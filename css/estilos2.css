@@ -1,0 +1,17 @@
+body{
+    background-image: url('../img/viboras.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin: 0;
+    height: 100vh;
+    text-align: center;
+    color: #ffffff;
+}
+
+canvas{
+    background-color: rgb(101, 82, 28);
+    border: 2px solid rgb(11, 10, 1);
+    height: 70vh;
+    
+}

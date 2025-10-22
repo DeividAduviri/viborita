@@ -1,0 +1,83 @@
+/* Asegúrate de que el body no tenga márgenes */
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: sans-serif;
+  color: #fefdfd;
+  
+}
+
+/* Estilo para el video de fondo */
+#video-fondo {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1; /* Lo pone detrás del contenido */
+}
+/* === MENÚ PRINCIPAL === */
+.menu-body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.menu-card {
+  background: #38343430;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 0 25px #00ff88;
+  width: 90%;
+  max-width: 400px;
+  text-align: center;
+}
+
+.play-btn {
+  display: inline-block;
+  background: linear-gradient(90deg, #00ff88, #00cc66);
+  color: #fefdfd;
+  border: none;
+  padding: 15px 25px;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: bold;
+  text-decoration: none;
+  margin-top: 20px;
+}
+
+.play-btn:hover {
+  background: linear-gradient(90deg, #00cc66, #00ff88);
+}
+
+.instr, .credits {
+  margin-top: 20px;
+  background: #4b4141;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* === JUEGO === */
+canvas {
+  background: #222;
+  border: 2px solid #0f0;
+  margin-top: 15px;
+}
+
+button:hover, .btn:hover {
+  background-color: #00c400;
+}
+
+.controls {
+  margin-top: 15px;
+}
+
